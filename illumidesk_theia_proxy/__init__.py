@@ -4,6 +4,10 @@ Return config on servers to start for illumidesk-theia-proxy
 See https://jupyter-server-proxy.readthedocs.io/en/latest/server-process.html
 for more information.
 """
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 import shutil
 import logging
